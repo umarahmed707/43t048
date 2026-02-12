@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        img{
+            height: 300px;
+            width: 300px;
+              background: transparent;
+box-shadow: 2px 2px 5px gray;
+        }
+        .container{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+      .table_container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+}
+
+table {
+  border-collapse: collapse; 
+}
+
+table td, 
+table th {
+  padding: 10px 20px;  
+  text-align: center;
+  border: 1px solid #000;
+}
+
+    </style>
+</head>
+<body>
+
+    <button style="background-color: blue; padding: 10px 20px; border-radius: 15px; font-size: 20px; color: white;" onclick="alert('i am MernStack Developer')">Click here</button>
+   <div class="container">
+    <img src="../image1.jpg" onclick="alert('Thanks for purchasing a phone from us')" alt="">
+    <img src="../image2.jpg" onclick="alert('Thanks for purchasing a phone from us')" alt="">
+    <img src="../image3.jpg" onclick="alert('Thanks for purchasing a phone from us')" alt="">
+    <img src="../image4.jpg" onclick="alert('Thanks for purchasing a phone from us')" alt="">
+   </div>
+
+
+   <table class="table_container">
+    <tr>
+        <td><b>Name</b></td>
+        <td><b>Roll_Number</b></td>
+        <td><b>Class</b></td>
+        <td><b>Button</b></td>
+    </tr>
+
+    <tr>
+        <th>Umar</th>
+        <th>34778</th>
+        <th>Bachlor</th>
+        <th><button onclick="deleterow(this)">Delete</button></th>
+    </tr>
+     <tr>
+        <th>Ubaid</th>
+        <th>34778</th>
+        <th>Bachlor</th>
+        <th><button onclick="deleterow(this)">Delete</button></th>
+    </tr>
+     <tr>
+        <th>Umair</th>
+        <th>34778</th>
+        <th>Bachlor</th>
+        <th><button onclick="deleterow(this)">Delete</button></th>
+    </tr>
+     <tr>
+         <tr>
+        <th>Hamza</th>
+        <th>34778</th>
+        <th>Bachlor</th>
+        <th><button onclick="deleterow(this)">Delete</button></th>
+    </tr>
+     <tr>
+        <th>Wali</th>
+        <th>34778</th>
+        <th>Bachlor</th>
+        <th><button onclick="deleterow(this)">Delete</button></th>
+    </tr>
+     <tr>
+        <th>hammad</th>
+        <th>34778</th>
+        <th>Bachlor</th>
+        <th><button onclick="deleterow(this)">Delete</button></th>
+    </tr>
+        <th>Hassan</th>
+        <th>34778</th>
+        <th>Bachlor</th>
+        <th><button onclick="deleterow(this)">Delete</button></th>
+    </tr>
+     <tr>
+        <th>Umar</th>
+        <th>34778</th>
+        <th>Bachlor</th>
+        <th><button onclick="deleterow(this)">Delete</button></th>
+    </tr>
+     <tr>
+        <th>Qadir</th>
+        <th>34778</th>
+        <th>Bachlor</th>
+        <th><button onclick="deleterow(this)">Delete</button></th>
+    </tr>
+     <tr>
+        <th>Arsalan</th>
+        <th>34778</th>
+        <th>Bachlor</th>
+        <th><button onclick="deleterow(this)">Delete</button></th>
+    </tr>
+   </table>
+
+   <img src="../image1.jpg" id="imgid" style="display: flex; justify-content: center;
+   align-items: center;" alt="" onmouseover="imageinout('new')" onmouseleave="imageinout()">
+
+
+<form action="" onsubmit="addstudent()">
+    <label for="">
+        <input type="text" name="" id="Student_name" placeholder="Please Enter your name">
+    </label>
+    <label for="">
+        <input type="text" name="" id="Student_ID">
+    </label>
+    <label for="">
+        <input type="text" name="" id="Student_Batch">
+    </label>
+<button>Submit</button>    
+</form>
+   <script>
+
+function addstudent(){
+    document.getElementById("Student_name").value;
+    document.getElementById("Student_ID").value;
+    
+
+}
+
+function deleterow(btn){
+    let row = btn.parentNode.parentNode
+    row.remove();
+}
+
+function imageinout(type){
+    if(type == "new"){
+        document.getElementById("imgid").src = '../image1.jpg'
+    }else{
+         document.getElementById("imgid").src = '../image2.jpg'
+    }
+}
+    </script>
+</body>
+</html>
